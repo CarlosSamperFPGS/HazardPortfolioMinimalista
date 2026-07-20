@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claudia de Vilafamés | Col·leccions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Fuentes elegantes de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- CABECERA Y MENÚ -->
+    <header class="navbar">
+        <div class="logo-container">
+            <h1 class="site-title">CLAUDIA DE VILAFAMÉS</h1>
+        </div>
+        <div class="theme-switcher">
+            <button id="theme-toggle-btn" class="theme-btn" title="Modo Oscuro / Mode Fosc" aria-label="Canviar tema">
+                <svg class="sun-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+        <nav class="main-nav">
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Inici</a></li>
+                <li><a href="colleccions.html" class="active" data-i18n="nav_collections">Col·leccions</a></li>
+                <li><a href="novetats.html" data-i18n="nav_news">Novetats</a></li>
+                <li><a href="bio.html" data-i18n="nav_bio">Bio</a></li>
+                <li><a href="contacte.html" data-i18n="nav_contact">Contacte</a></li>
+            </ul>
+            <div class="lang-switcher">
+                <button onclick="changeLanguage('va')" class="lang-btn active" data-lang="va" title="Valencià" aria-label="Valencià">
+                    <svg class="flag-icon" viewBox="0 0 30 20" width="18" height="12" aria-hidden="true">
+                        <rect width="30" height="20" fill="#fcd116"/>
+                        <rect y="2.22" width="30" height="2.22" fill="#d81e05"/>
+                        <rect y="6.66" width="30" height="2.22" fill="#d81e05"/>
+                        <rect y="11.1" width="30" height="2.22" fill="#d81e05"/>
+                        <rect y="15.54" width="30" height="2.22" fill="#d81e05"/>
+                        <rect width="8" height="20" fill="#002b7f"/>
+                        <path d="M1.5 5h5l-1 4h-3z" fill="#fcd116"/>
+                        <circle cx="4" cy="13" r="1.2" fill="#d81e05"/>
+                    </svg>
+                </button>
+                <button onclick="changeLanguage('es')" class="lang-btn" data-lang="es" title="Castellano" aria-label="Castellano">
+                    <svg class="flag-icon" viewBox="0 0 30 20" width="18" height="12" aria-hidden="true">
+                        <rect width="30" height="20" fill="#c60b1e"/>
+                        <rect y="5" width="30" height="10" fill="#ffc400"/>
+                    </svg>
+                </button>
+                <button onclick="changeLanguage('en')" class="lang-btn" data-lang="en" title="English" aria-label="English">
+                    <svg class="flag-icon" viewBox="0 0 30 20" width="18" height="12" aria-hidden="true">
+                        <clipPath id="uk-clip-colleccions"><rect width="30" height="20"/></clipPath>
+                        <g clip-path="url(#uk-clip-colleccions)">
+                            <rect width="30" height="20" fill="#012169"/>
+                            <path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4"/>
+                            <path d="M0 0l30 20M30 0L0 20" stroke="#c8102e" stroke-width="2.5"/>
+                            <path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/>
+                            <path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.6"/>
+                        </g>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL: GALERÍA DE ARTE -->
+    <main class="collections-container">
+
+        <!-- 1. VISTA PRINCIPAL: PORTADAS DESTACADAS DE CADA SECCIÓN -->
+        <div id="collections-overview" class="collections-overview-grid">
+            <div class="collection-cover-card" data-select="ceps">
+                <img src="DatosWordPress/uploads/2021/01/1-21.jpg" alt="CEPS" loading="lazy">
+                <div class="cover-overlay">
+                    <h3 class="cover-title" data-i18n="col_title_ceps">CEPS</h3>
+                </div>
+            </div>
+            <div class="collection-cover-card" data-select="fardells">
+                <img src="DatosWordPress/uploads/2019/06/9-21.jpg" alt="FARDELLS" loading="lazy">
+                <div class="cover-overlay">
+                    <h3 class="cover-title" data-i18n="col_title_fardells">FARDELLS</h3>
+                </div>
+            </div>
+            <div class="collection-cover-card" data-select="rostres">
+                <img src="DatosWordPress/uploads/2015/01/1-16.jpg" alt="ROSTRES OCULTS" loading="lazy">
+                <div class="cover-overlay">
+                    <h3 class="cover-title" data-i18n="col_title_rostres">ROSTRES OCULTS</h3>
+                </div>
+            </div>
+            <div class="collection-cover-card" data-select="joguines">
+                <img src="DatosWordPress/uploads/2015/01/2-13.jpg" alt="JOGUINES" loading="lazy">
+                <div class="cover-overlay">
+                    <h3 class="cover-title" data-i18n="col_title_joguines">JOGUINES</h3>
+                </div>
+            </div>
+            <div class="collection-cover-card" data-select="bodegons">
+                <img src="DatosWordPress/uploads/2022/01/39-18.jpg" alt="BODEGONS" loading="lazy">
+                <div class="cover-overlay">
+                    <h3 class="cover-title" data-i18n="col_title_bodegons">BODEGONS</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. TEXTO NARRATIVO FUSIONADO CON CADA COLECCIÓN -->
+        <div class="intros-container" style="display: none;">
+            <div class="collection-intro" data-intro="ceps">
+                <h3 class="collection-main-title" data-i18n="col_title_ceps">CEPS</h3>
+                <p class="collection-description-text" data-i18n="col_ceps_desc"></p>
+            </div>
+            <div class="collection-intro" data-intro="fardells">
+                <h3 class="collection-main-title" data-i18n="col_title_fardells">FARDELLS</h3>
+                <p class="collection-description-text" data-i18n="col_fardells_desc"></p>
+            </div>
+            <div class="collection-intro" data-intro="rostres">
+                <h3 class="collection-main-title" data-i18n="col_title_rostres">ROSTRES OCULTS</h3>
+                <p class="collection-description-text" data-i18n="col_rostres_desc"></p>
+            </div>
+            <div class="collection-intro" data-intro="joguines">
+                <h3 class="collection-main-title" data-i18n="col_title_joguines">JOGUINES</h3>
+                <p class="collection-description-text" data-i18n="col_joguines_desc"></p>
+            </div>
+            <div class="collection-intro" data-intro="bodegons">
+                <h3 class="collection-main-title" data-i18n="col_title_bodegons">BODEGONS</h3>
+                <p class="collection-description-text" data-i18n="col_bodegons_desc"></p>
+            </div>
+        </div>
+
+        <!-- 3. GALERÍA DE CUADROS CONTINUA SIN ESPACIO ENTRE IMÁGENES -->
+        <div class="gallery-grid" style="display: none;">
+
+            <!-- --- SÈRIE CEPS --- -->
+            <div class="gallery-item ceps">
+                <img src="DatosWordPress/uploads/2021/01/1-21.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item ceps">
+                <img src="DatosWordPress/uploads/2021/01/25-20.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item ceps">
+                <img src="DatosWordPress/uploads/2021/01/25-21.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item ceps">
+                <img src="DatosWordPress/uploads/2021/01/26-20.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item ceps">
+                <img src="DatosWordPress/uploads/2021/01/61-21-Prova-per-a-imprenta-gran-2.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item ceps">
+                <img src="DatosWordPress/uploads/2021/01/62-21-Prova-per-a-imprenta-xicotet.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+
+            <!-- --- SÈRIE FARDELLS --- -->
+            <div class="gallery-item fardells">
+                <img src="DatosWordPress/uploads/2019/06/9-21.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item fardells">
+                <img src="DatosWordPress/uploads/2019/06/10-21.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item fardells">
+                <img src="DatosWordPress/uploads/2019/06/12-21.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item fardells">
+                <img src="DatosWordPress/uploads/2019/06/23-18.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+
+            <!-- --- SÈRIE ROSTRES OCULTS --- -->
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/1-16.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/2-16.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/4-14.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/10-16-2.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/11-15.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/30-15.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/31-15.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/36-15.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/Cap-1.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/Cap-2.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/cap-decapitat.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/Rostre-ocult.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item rostres">
+                <img src="DatosWordPress/uploads/2015/01/Silenci-cec-II.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+
+            <!-- --- SÈRIE JOGUINES --- -->
+            <div class="gallery-item joguines">
+                <img src="DatosWordPress/uploads/2015/01/2-13.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item joguines">
+                <img src="DatosWordPress/uploads/2015/01/3-13.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item joguines">
+                <img src="DatosWordPress/uploads/2015/01/7-13.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item joguines">
+                <img src="DatosWordPress/uploads/2015/01/31-13.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item joguines">
+                <img src="DatosWordPress/uploads/2015/01/40-a-16.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item joguines">
+                <img src="DatosWordPress/uploads/2015/01/102.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item joguines">
+                <img src="DatosWordPress/uploads/2015/01/103.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item joguines">
+                <img src="DatosWordPress/uploads/2015/01/105.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item joguines">
+                <img src="DatosWordPress/uploads/2015/01/ninacaixa.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+
+            <!-- --- SÈRIE BODEGONS --- -->
+            <div class="gallery-item bodegons">
+                <img src="DatosWordPress/uploads/2015/01/6.-Caixa-Box-56x46-cm.-Oil-on-canvas-1900-€.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item bodegons">
+                <img src="DatosWordPress/uploads/2015/01/21-16.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item bodegons">
+                <img src="DatosWordPress/uploads/2015/01/24-16.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item bodegons">
+                <img src="DatosWordPress/uploads/2015/01/36-16.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item bodegons">
+                <img src="DatosWordPress/uploads/2022/01/3-21.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item bodegons">
+                <img src="DatosWordPress/uploads/2022/01/28-20.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item bodegons">
+                <img src="DatosWordPress/uploads/2022/01/39-18.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item bodegons">
+                <img src="DatosWordPress/uploads/2015/01/1-12.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item bodegons">
+                <img src="DatosWordPress/uploads/2015/01/1-14.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+            <div class="gallery-item bodegons">
+                <img src="DatosWordPress/uploads/2015/01/50-13.jpg" alt="Cuadro Claudia de Vilafamés" loading="lazy">
+            </div>
+
+        </div>
+
+        <!-- 4. NAVEGACIÓN INFERIOR ENTRE COLECCIONES (DISEÑO PREMIUM CENTRADO) -->
+        <div class="collection-nav-bar" style="display: none;">
+            <button id="prev-collection-btn" class="collection-nav-btn" aria-label="Anterior">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                <span data-i18n="btn_prev">Anterior</span>
+            </button>
+            <button id="overview-collection-btn" class="collection-nav-btn" aria-label="Totes les Sèries">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                <span data-i18n="btn_all_collections">Totes les Sèries</span>
+            </button>
+            <div class="collection-indicator">
+                <span id="current-collection-num">01</span> &nbsp;/&nbsp; <span>05</span>
+            </div>
+            <button id="next-collection-btn" class="collection-nav-btn" aria-label="Següent">
+                <span data-i18n="btn_next">Següent</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+        </div>
+    </main>
+
+    <!-- ENLACES A REDES SOCIALES (Solo Iconos) -->
+    <section class="social-section">
+        <div class="social-links">
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram Claudia" class="social-link">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                </svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram Espai Creatiu" class="social-link">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook Claudia" class="social-link">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="footer-content">
+            <p data-i18n="footer_copyright">&copy; 2026 Hazard Carlos Samper. Tots els drets reservats.</p>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL PARA AMPLIAR IMÁGENES -->
+    <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true">
+        <span id="lightbox-close" class="lightbox-close">&times;</span>
+        <img id="lightbox-img" class="lightbox-content" src="" alt="Obra de Claudia de Vilafamés">
+        <div id="lightbox-title" class="lightbox-caption"></div>
+    </div>
+
+    <!-- LÓGICA DE JAVASCRIPT -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
